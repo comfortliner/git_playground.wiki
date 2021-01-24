@@ -2,8 +2,11 @@
 
 ## Das remote-repo zurücksetzen
 Sollte nur durchgeführt werden, wenn man alleine an dem remote-repo arbeitet.
-1. Den `.git` Ordner im lokal-repo löschen
-2. Das lokal-repo neu aufsetzen
+
+Das local-repo dient als Vorlage.
+
+1. Den `.git` Ordner im local-repo löschen
+2. Das local-repo neu aufsetzen
 ```shell
 $ cd (project-directory)
 $ git init
